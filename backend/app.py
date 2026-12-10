@@ -20,7 +20,7 @@ from flask_cors import CORS
 from bson.errors import InvalidId
 from gridfs.errors import NoFile
 
-from backend.detector import AnimalModelDetector, ModelNotConfiguredError
+from backend.detector import AnimalModelDetector, ImageTooLargeError, ModelNotConfiguredError
 from backend.animal_data import enrich_detection
 from backend.knowledge_retrieval import answer_species_question, load_local_knowledge
 from backend.mongo_store import MongoStore, load_local_species_catalog
@@ -135,7 +135,7 @@ def _extract_image_from_request() -> tuple[bytes, str, str]:
         source_type = request.form.get("sourceType", "upload")
         return image_bytes, mime_type, source_type
 
-    payload = request.get_json(silent=True) or {}
+    payload = request.get_json(cache=False, silent=True) or {}
     image_base64 = payload.get("imageBase64")
     if not isinstance(image_base64, str) or not image_base64.strip():
         raise ValueError(
@@ -309,6 +309,8 @@ def create_app(
         # Stage 1: Animal Detection & Classification via user-provided model
         try:
             model_result = active_detector.detect_bytes(image_bytes)
+        except ImageTooLargeError as err:
+            return jsonify({"error": str(err), "code": "IMAGE_TOO_LARGE"}), 413
         except ModelNotConfiguredError as err:
             return jsonify({"error": str(err), "code": "MODEL_NOT_LOADED"}), 503
         except Exception as err:

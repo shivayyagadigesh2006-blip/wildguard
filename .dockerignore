@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+!.env.example
+node_modules
+dist
+android
+.aistudio
+.pytest_cache
+__pycache__
+*.py[cod]
+.venv
+venv
+backend/models/*.pth

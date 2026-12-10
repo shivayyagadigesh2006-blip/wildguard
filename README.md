@@ -69,6 +69,32 @@ returns the source names. When MongoDB is configured, retrieval uses the seeded 
 species and animal-guide records; otherwise it reads the local JSON files. No external
 LLM or API key is used, so answers are limited to information present in those sources.
 
+## Deploy to Render
+
+The repository includes a Render Blueprint and Dockerfile for deploying the web app and
+Flask API together. In Render, create a **Blueprint** from this GitHub repository and
+select the `render.yaml` file. The service uses Render's Free plan (512 MB RAM) and
+includes a CPU-only ONNX Runtime copy of the bundled classifier. The deployment-only
+ONNX model was converted from the same PyTorch checkpoint; local development is unchanged.
+
+The Free-plan configuration runs one Gunicorn worker and one request thread, disables the
+additional Faster R-CNN localization model, and downsizes JPEG uploads to a 1024-pixel
+maximum edge. Non-JPEG images above 8 megapixels are rejected with HTTP 413. These limits
+keep the memory footprint below the Free-plan limit in local inference checks. On this
+plan, detections classify the whole image and do not provide localized animal boxes.
+An Android-style 10.7 MB base64 detection request peaked at about 225 MB RSS locally;
+monitor Render's memory metrics after deployment because its runtime may differ.
+
+The service's `/api/health` endpoint is used for deployment health checks. Render Free
+services may sleep after inactivity, and their local filesystem is ephemeral. Configure
+`MONGODB_URI` and optionally `MONGODB_DATABASE` in the Render dashboard if detection
+history and photo persistence are needed; do not put database credentials in the
+repository. Without MongoDB, detection history is session-only.
+
+The browser app and API are served from the same Render URL. To use the Android app with
+the deployed backend, set `VITE_API_BASE_URL` to that HTTPS URL when building the Android
+client, then rebuild and reinstall it.
+
 ## Android application
 
 The Android client is the existing React application packaged with Capacitor; the Flask

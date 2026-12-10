@@ -37,6 +37,10 @@ class ModelNotConfiguredError(RuntimeError):
     """Raised when no animal detection/classification model has been provided yet."""
 
 
+class ImageTooLargeError(ValueError):
+    """Raised when an image exceeds the configured safe decode size."""
+
+
 @dataclass
 class DetectionOutput:
     animal_detected: bool
@@ -174,6 +178,14 @@ class AnimalModelDetector:
             default=0.35,
         )
         self.input_size = int(os.getenv("ANIMAL_INPUT_SIZE", "224") or "224")
+        self.enable_localization = (
+            os.getenv("ANIMAL_ENABLE_LOCALIZATION", "true").strip().lower()
+            not in {"0", "false", "no", "off"}
+        )
+        self.max_image_side = int(os.getenv("ANIMAL_MAX_IMAGE_SIDE", "0") or "0")
+        self.max_image_pixels = int(os.getenv("ANIMAL_MAX_IMAGE_PIXELS", "0") or "0")
+        if self.max_image_side < 0 or self.max_image_pixels < 0:
+            raise ValueError("Image size limits must be zero or positive.")
         self.requested_type = (
             (model_type or os.getenv("ANIMAL_MODEL_TYPE") or "auto").strip().lower()
         )
@@ -338,7 +350,30 @@ class AnimalModelDetector:
             )
             raise ModelNotConfiguredError(hint)
 
-        image = Image.open(io.BytesIO(image_bytes)).convert("RGB")
+        with Image.open(io.BytesIO(image_bytes)) as image:
+            if self.max_image_side:
+                if (
+                    self.max_image_pixels
+                    and image.width * image.height > self.max_image_pixels
+                    and image.format not in {"JPEG", "MPO"}
+                ):
+                    raise ImageTooLargeError(
+                        "This image is too large to safely process. Upload a smaller image."
+                    )
+
+                image.draft("RGB", (self.max_image_side, self.max_image_side))
+                if (
+                    self.max_image_pixels
+                    and image.width * image.height > self.max_image_pixels
+                ):
+                    raise ImageTooLargeError(
+                        "This image is too large to safely process. Upload a smaller image."
+                    )
+                image.thumbnail(
+                    (self.max_image_side, self.max_image_side),
+                    Image.Resampling.BILINEAR,
+                )
+            image = image.convert("RGB")
         return self.detect_image(image)
 
     def detect_image(self, image: Image.Image) -> DetectionOutput:
@@ -653,7 +688,11 @@ class AnimalModelDetector:
         import torch
 
         model_label = self.configured_model_path.name if self.configured_model_path else "PyTorch"
-        localized = self._predict_pytorch_multi(image, model_label, torch)
+        localized = (
+            self._predict_pytorch_multi(image, model_label, torch)
+            if self.enable_localization
+            else None
+        )
         if localized is not None:
             return localized
 

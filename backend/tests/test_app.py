@@ -13,6 +13,7 @@ from backend.app import create_app, normalize_atlas_taxa_response, resolve_atlas
 from backend.detector import (
     AnimalModelDetector,
     DetectionOutput,
+    ImageTooLargeError,
     ModelNotConfiguredError,
     clamp_box_to_thousand,
     format_class_label,
@@ -527,6 +528,60 @@ def test_pytorch_classifier_localizes_and_classifies_multiple_animals(
     assert len(output.all_detections) == 2
     assert {item["label"] for item in output.all_detections} == {"Tiger", "Elephant"}
     assert output.all_detections[0]["detectionBox"] != output.all_detections[1]["detectionBox"]
+
+
+def test_pytorch_classifier_can_skip_localization(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import numpy as np
+
+    detector = FakeDetector(loaded=True)
+    detector.enable_localization = False
+    monkeypatch.setattr(
+        detector,
+        "_predict_pytorch_multi",
+        lambda *_args: pytest.fail("Localization should be disabled."),
+    )
+    monkeypatch.setattr(
+        detector,
+        "_classify_pytorch_image",
+        lambda *_args: np.array([0.95, 0.05]),
+    )
+
+    output = detector._predict_pytorch(Image.new("RGB", (100, 100)))
+
+    assert output.animal_detected is True
+    assert output.model_name == "PyTorch (fake.pt)"
+
+
+def test_detector_downscales_and_rejects_oversized_images(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import io
+
+    monkeypatch.setenv("ANIMAL_MAX_IMAGE_SIDE", "64")
+    monkeypatch.setenv("ANIMAL_MAX_IMAGE_PIXELS", "20000")
+    detector = AnimalModelDetector(model_type="unsupported", models_dir=Path("missing"))
+    detector._model = object()
+    detector._loaded_type = "custom"
+    seen_sizes: list[tuple[int, int]] = []
+    monkeypatch.setattr(
+        detector,
+        "detect_image",
+        lambda image: seen_sizes.append(image.size) or DetectionOutput(
+            False, "No animal detected", 0.0, {"ymin": 0, "xmin": 0, "ymax": 0, "xmax": 0}
+        ),
+    )
+
+    jpeg = io.BytesIO()
+    Image.new("RGB", (128, 96)).save(jpeg, format="JPEG")
+    detector.detect_bytes(jpeg.getvalue())
+    assert seen_sizes == [(64, 48)]
+
+    png = io.BytesIO()
+    Image.new("RGB", (256, 192)).save(png, format="PNG")
+    with pytest.raises(ImageTooLargeError):
+        detector.detect_bytes(png.getvalue())
 
 
 def test_custom_python_model_hook_end_to_end(tmp_path: Path) -> None:
