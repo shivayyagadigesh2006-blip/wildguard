@@ -43,3 +43,4 @@ PYTORCH_LABELS_PATH="./labels.txt"
 The Python service exposes `POST /detect` for
 `{"imageBase64":"...","mimeType":"image/jpeg"}` and `GET /health`.
 # wildguard
+# wildguard
