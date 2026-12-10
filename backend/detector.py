@@ -37,7 +37,11 @@ class ModelNotConfiguredError(RuntimeError):
     """Raised when no animal detection/classification model has been provided yet."""
 
 
-class ImageTooLargeError(ValueError):
+class InvalidImageError(ValueError):
+    """Raised when uploaded bytes are not a valid supported image."""
+
+
+class ImageTooLargeError(InvalidImageError):
     """Raised when an image exceeds the configured safe decode size."""
 
 
@@ -350,30 +354,37 @@ class AnimalModelDetector:
             )
             raise ModelNotConfiguredError(hint)
 
-        with Image.open(io.BytesIO(image_bytes)) as image:
-            if self.max_image_side:
-                if (
-                    self.max_image_pixels
-                    and image.width * image.height > self.max_image_pixels
-                    and image.format not in {"JPEG", "MPO"}
-                ):
-                    raise ImageTooLargeError(
-                        "This image is too large to safely process. Upload a smaller image."
-                    )
+        try:
+            with Image.open(io.BytesIO(image_bytes)) as image:
+                if self.max_image_side:
+                    if (
+                        self.max_image_pixels
+                        and image.width * image.height > self.max_image_pixels
+                        and image.format not in {"JPEG", "MPO"}
+                    ):
+                        raise ImageTooLargeError(
+                            "This image is too large to safely process. Upload a smaller image."
+                        )
 
-                image.draft("RGB", (self.max_image_side, self.max_image_side))
-                if (
-                    self.max_image_pixels
-                    and image.width * image.height > self.max_image_pixels
-                ):
-                    raise ImageTooLargeError(
-                        "This image is too large to safely process. Upload a smaller image."
+                    image.draft("RGB", (self.max_image_side, self.max_image_side))
+                    if (
+                        self.max_image_pixels
+                        and image.width * image.height > self.max_image_pixels
+                    ):
+                        raise ImageTooLargeError(
+                            "This image is too large to safely process. Upload a smaller image."
+                        )
+                    image.thumbnail(
+                        (self.max_image_side, self.max_image_side),
+                        Image.Resampling.BILINEAR,
                     )
-                image.thumbnail(
-                    (self.max_image_side, self.max_image_side),
-                    Image.Resampling.BILINEAR,
-                )
-            image = image.convert("RGB")
+                image = image.convert("RGB")
+        except Image.DecompressionBombError as exc:
+            raise ImageTooLargeError(
+                "This image has too many pixels to safely process. Upload a smaller image."
+            ) from exc
+        except OSError as exc:
+            raise InvalidImageError("Uploaded data is not a valid supported image.") from exc
         return self.detect_image(image)
 
     def detect_image(self, image: Image.Image) -> DetectionOutput:

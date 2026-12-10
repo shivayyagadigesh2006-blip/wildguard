@@ -14,6 +14,7 @@ from backend.detector import (
     AnimalModelDetector,
     DetectionOutput,
     ImageTooLargeError,
+    InvalidImageError,
     ModelNotConfiguredError,
     clamp_box_to_thousand,
     format_class_label,
@@ -265,6 +266,47 @@ def test_detect_returns_503_when_no_model_loaded() -> None:
     )
     assert response.status_code == 503
     assert response.get_json()["code"] == "MODEL_NOT_LOADED"
+
+
+def test_detect_rejects_non_object_json_payload() -> None:
+    app = create_app(detector=FakeDetector(), load_env=False)
+    response = app.test_client().post("/api/wildlife/detect", json=[])
+
+    assert response.status_code == 400
+    assert response.get_json()["error"].startswith("A live camera frame")
+
+
+def test_oversized_api_request_returns_json_413() -> None:
+    app = create_app(detector=FakeDetector(), load_env=False)
+    app.config["MAX_CONTENT_LENGTH"] = 4
+    response = app.test_client().post(
+        "/api/wildlife/detect",
+        data=b"12345",
+        content_type="application/json",
+    )
+
+    assert response.status_code == 413
+    assert response.get_json() == {
+        "error": "Request body exceeds the 21 MiB limit.",
+        "code": "REQUEST_TOO_LARGE",
+    }
+
+
+def test_detect_returns_400_for_invalid_image_bytes() -> None:
+    detector = FakeDetector()
+
+    def reject_image(_image_bytes: bytes) -> DetectionOutput:
+        raise InvalidImageError("Uploaded data is not a valid supported image.")
+
+    detector.detect_bytes = reject_image
+    app = create_app(detector=detector, load_env=False)
+    response = app.test_client().post(
+        "/api/wildlife/detect",
+        json={"imageBase64": "bm90LWEtanBlZw==", "mimeType": "image/jpeg"},
+    )
+
+    assert response.status_code == 400
+    assert response.get_json()["code"] == "INVALID_IMAGE"
 
 
 def test_detect_returns_local_model_detection() -> None:
@@ -572,6 +614,9 @@ def test_detector_downscales_and_rejects_oversized_images(
             False, "No animal detected", 0.0, {"ymin": 0, "xmin": 0, "ymax": 0, "xmax": 0}
         ),
     )
+
+    with pytest.raises(InvalidImageError):
+        detector.detect_bytes(b"not an image")
 
     jpeg = io.BytesIO()
     Image.new("RGB", (128, 96)).save(jpeg, format="JPEG")

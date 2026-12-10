@@ -19,8 +19,14 @@ from flask import Flask, Response, jsonify, request, send_from_directory
 from flask_cors import CORS
 from bson.errors import InvalidId
 from gridfs.errors import NoFile
+from werkzeug.exceptions import RequestEntityTooLarge
 
-from backend.detector import AnimalModelDetector, ImageTooLargeError, ModelNotConfiguredError
+from backend.detector import (
+    AnimalModelDetector,
+    ImageTooLargeError,
+    InvalidImageError,
+    ModelNotConfiguredError,
+)
 from backend.animal_data import enrich_detection
 from backend.knowledge_retrieval import answer_species_question, load_local_knowledge
 from backend.mongo_store import MongoStore, load_local_species_catalog
@@ -180,7 +186,7 @@ def create_app(
         load_dotenv(ROOT_DIR / ".env.local", override=True)
 
     app = Flask(__name__, static_folder=None)
-    app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 * 1024  # 16 MB upload guard
+    app.config["MAX_CONTENT_LENGTH"] = 21 * 1024 * 1024
     configured_origins = os.getenv("CORS_ALLOWED_ORIGINS", "").strip()
     allowed_origins = (
         [origin.strip() for origin in configured_origins.split(",") if origin.strip()]
@@ -199,6 +205,20 @@ def create_app(
         active_mongo = MongoStore.from_environment()
         if active_mongo is not None:
             active_mongo.initialize()
+
+    @app.errorhandler(RequestEntityTooLarge)
+    def request_too_large(_error: RequestEntityTooLarge) -> Response | tuple[Response, int]:
+        if request.path.startswith("/api/"):
+            return (
+                jsonify(
+                    {
+                        "error": "Request body exceeds the 21 MiB limit.",
+                        "code": "REQUEST_TOO_LARGE",
+                    }
+                ),
+                413,
+            )
+        return _error
 
     @app.get("/api/health")
     def health() -> tuple[Response, int]:
@@ -311,6 +331,8 @@ def create_app(
             model_result = active_detector.detect_bytes(image_bytes)
         except ImageTooLargeError as err:
             return jsonify({"error": str(err), "code": "IMAGE_TOO_LARGE"}), 413
+        except InvalidImageError as err:
+            return jsonify({"error": str(err), "code": "INVALID_IMAGE"}), 400
         except ModelNotConfiguredError as err:
             return jsonify({"error": str(err), "code": "MODEL_NOT_LOADED"}), 503
         except Exception as err:
