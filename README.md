@@ -91,9 +91,9 @@ services may sleep after inactivity, and their local filesystem is ephemeral. Co
 history and photo persistence are needed; do not put database credentials in the
 repository. Without MongoDB, detection history is session-only.
 
-The browser app and API are served from the same Render URL. To use the Android app with
-the deployed backend, set `VITE_API_BASE_URL` to that HTTPS URL when building the Android
-client, then rebuild and reinstall it.
+The browser app and API are served from the same Render URL. The Android app defaults to
+`https://wildguard-uk1l.onrender.com`; override it with `VITE_API_BASE_URL` when building
+for a different backend, then rebuild and reinstall the client.
 
 ## Android application
 
@@ -105,11 +105,11 @@ status bar, splash screen, and hardware back button are integrated with the app 
 
 ### Configure the Android API
 
-Before building the Android app, set `VITE_API_BASE_URL` in the build environment to the
-origin of a deployed Flask API, for example `https://api.your-domain.example`. It must be
-an HTTPS URL with no username, password, query, or fragment. Vite embeds this value into
-the application at build time; rebuilding is required after changing it. The mobile app
-does not use the development-only Vite proxy.
+The Android app defaults to `https://wildguard-uk1l.onrender.com`. To use another API,
+set `VITE_API_BASE_URL` in the build environment to its HTTPS origin, with no username,
+password, query, or fragment. Vite embeds this value at build time, so rebuild and
+reinstall the app after changing it. The mobile app does not use the development-only
+Vite proxy.
 
 Set `CORS_ALLOWED_ORIGINS` on the Flask service to a comma-separated allowlist of the
 deployed web origin and `https://localhost` for the Android WebView. The local default

@@ -1,17 +1,14 @@
 import { Capacitor } from '@capacitor/core';
 
-const configuredApiBaseUrl = import.meta.env.VITE_API_BASE_URL?.trim().replace(/\/+$/, '');
+const DEFAULT_API_BASE_URL = 'https://wildguard-uk1l.onrender.com';
+const configuredApiBaseUrl = (
+  import.meta.env.VITE_API_BASE_URL?.trim() || DEFAULT_API_BASE_URL
+).replace(/\/+$/, '');
 
 export function apiUrl(path: string): string {
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
   if (!Capacitor.isNativePlatform()) {
     return normalizedPath;
-  }
-
-  if (!configuredApiBaseUrl) {
-    throw new Error(
-      'The mobile app needs VITE_API_BASE_URL set to the deployed Flask API origin.'
-    );
   }
 
   let baseUrl: URL;
