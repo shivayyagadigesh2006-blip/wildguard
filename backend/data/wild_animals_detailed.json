@@ -1,0 +1,1425 @@
+{
+  "title": "Wild Animals Detailed Guide",
+  "total_animals": 27,
+  "disclaimer": "General educational information. In a real wildlife emergency, contact local forest/wildlife authorities or trained rescuers. Figures are approximate and vary by subspecies and region.",
+  "danger_level_scale": {
+    "Low": "Rarely a risk to people; may bite or scratch if handled",
+    "Moderate": "Can injure if provoked, cornered or protecting young",
+    "High": "Can seriously injure or kill if surprised or provoked",
+    "Very high": "Responsible for human fatalities; keep maximum distance"
+  },
+  "general_rules": [
+    "Never feed, touch, chase or take selfies with wild animals.",
+    "Keep at least 100 yards (91 m) from bears and wolves and 25 yards (23 m) from other large wildlife unless local rules say more.",
+    "Never come between a mother and her young.",
+    "Never corner an animal; always leave it a clear escape route.",
+    "Store food and waste securely; food-habituated animals become dangerous and are often killed.",
+    "Stay in vehicles or on marked trails inside protected areas.",
+    "Report injured, orphaned or conflict animals to wildlife authorities instead of handling them."
+  ],
+  "animals": [
+    {
+      "id": 1,
+      "name": "Bison",
+      "scientific_name": "Bison bison (American), Bison bonasus (European)",
+      "type": "Large herbivore (bovine)",
+      "habitat": "Prairies, grasslands, open woodlands, river valleys",
+      "regions": ["North America", "Europe (European bison)"],
+      "diet": "Herbivore: grasses, sedges, shrubs",
+      "physical": {
+        "weight": "Males 450-1,000 kg, females 320-550 kg",
+        "height": "Up to about 1.9 m at the shoulder",
+        "top_speed": "Up to about 55-60 km/h"
+      },
+      "lifespan_wild": "15-20 years",
+      "social_structure": "Herds of females and young; adult bulls often solitary or in small groups",
+      "activity_pattern": "Active day and night, grazes in several bouts",
+      "conservation_status": "Near Threatened",
+      "danger_level": "High",
+      "behaviours": [
+        "Appears calm but can charge suddenly when stressed",
+        "Warning signs: raised tail, head bobbing, snorting, pawing the ground",
+        "Wallows in dust to deter insects and shed fur",
+        "Bulls fight during the late-summer rut"
+      ],
+      "communication": "Grunts, snorts and bellows; body posture and scent",
+      "reproduction": "Single calf after about 9 months; calves are reddish-orange",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Stay at least 25 yards (23 m) away, more in the rut",
+            "Move away slowly if a bison changes behaviour",
+            "Use a zoom lens and stay in your vehicle where advised"
+          ],
+          "dont": [
+            "Do not approach for photos",
+            "Do not block roads or paths, or walk between a cow and calf",
+            "Do not assume a calm animal is safe"
+          ]
+        },
+        "if_charged": "Retreat behind a car, large tree or solid object; do not run in the open."
+      },
+      "interesting_facts": [
+        "Largest land mammal in North America",
+        "Can spin and jump despite its bulk",
+        "Nearly wiped out in the 1800s, now recovering"
+      ],
+      "threats": ["Historic overhunting", "Habitat loss", "Disease from cattle", "Genetic dilution"],
+      "important_points": [
+        "Many tourist injuries occur because people treat bison like tame animals",
+        "They are faster and more agile than they look"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Black Bear",
+      "scientific_name": "Ursus americanus",
+      "type": "Bear (omnivore)",
+      "habitat": "Forests, mountains, swamps, increasingly near towns",
+      "regions": ["North America"],
+      "diet": "Omnivore: berries, nuts, grasses, insects, fish, carrion, human food",
+      "physical": {
+        "weight": "Males 60-270 kg, females 40-150 kg",
+        "length": "1.2-1.9 m",
+        "top_speed": "Up to about 55 km/h"
+      },
+      "lifespan_wild": "10-25 years",
+      "social_structure": "Solitary except mothers with cubs",
+      "activity_pattern": "Mostly dawn, dusk and night; can be active by day",
+      "conservation_status": "Least Concern",
+      "danger_level": "Moderate to high",
+      "behaviours": [
+        "Excellent tree climber and strong swimmer",
+        "Enters winter dormancy (torpor) in cold regions",
+        "Bluff charges and jaw popping are warning signals",
+        "Quickly learns to raid food, garbage and bird feeders"
+      ],
+      "communication": "Huffs, woofs, jaw clacking, moans; scent marking on trees",
+      "reproduction": "1-3 cubs born in winter dens; cubs stay with mother for about 1.5 years",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Stay calm, speak firmly and back away slowly",
+            "Make yourself look large and keep your group together",
+            "Carry bear spray in bear country and keep it accessible"
+          ],
+          "dont": [
+            "Do not run or climb a tree",
+            "Do not leave food, coolers or scented items in tents or cars",
+            "Do not approach cubs"
+          ]
+        },
+        "if_attacked": "If it is a defensive attack, protect your head and neck. If it is predatory, or it persists, fight back with everything you have."
+      },
+      "interesting_facts": [
+        "Not always black; can be brown, cinnamon, blond or even white (Kermode)",
+        "Strong sense of smell, far better than a dog's"
+      ],
+      "threats": ["Habitat loss", "Vehicle collisions", "Human conflict over food"],
+      "important_points": [
+        "A fed bear is a dead bear",
+        "Black bear attacks are rare but increase where food is available"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brown Bear",
+      "scientific_name": "Ursus arctos",
+      "type": "Bear (omnivore)",
+      "habitat": "Forests, mountains, tundra, coasts",
+      "regions": ["North America (grizzly)", "Europe", "Russia and Asia"],
+      "diet": "Omnivore: salmon, berries, roots, grasses, mammals, carrion",
+      "physical": {
+        "weight": "Typically 130-600 kg; large coastal bears can exceed this",
+        "length": "1.7-2.8 m",
+        "top_speed": "Up to about 50 km/h"
+      },
+      "lifespan_wild": "20-30 years",
+      "social_structure": "Mostly solitary; gathers at rich food sources like salmon runs",
+      "activity_pattern": "Dawn, dusk and night; hibernates in winter",
+      "conservation_status": "Least Concern (some populations are endangered or isolated)",
+      "danger_level": "High",
+      "behaviours": [
+        "Fiercely defends cubs, carcasses and personal space",
+        "Hyperphagia in autumn: eats heavily to build fat for winter",
+        "Stands on hind legs to see and smell, not necessarily to attack",
+        "Caches food and defends it"
+      ],
+      "communication": "Growls, woofs, jaw popping, huffing; scent marking on trees",
+      "reproduction": "1-4 cubs born in winter dens; cubs stay for 2-3 years",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Stay at least 100 yards (91 m) away",
+            "Speak calmly and back away slowly sideways",
+            "Carry bear spray and make noise on trails"
+          ],
+          "dont": [
+            "Do not run or climb a tree as a first reaction",
+            "Do not stare aggressively or surprise a bear at close range",
+            "Do not camp near carcasses or salmon streams"
+          ]
+        },
+        "if_attacked": "If the attack is defensive, lie on your stomach with hands behind your neck and play dead. If it turns predatory or continues, fight back."
+      },
+      "interesting_facts": [
+        "Can smell food from several kilometres away",
+        "Brown bears and grizzlies are the same species",
+        "Fast runners uphill and downhill, despite bulk"
+      ],
+      "threats": ["Habitat fragmentation", "Poaching", "Human conflict", "Declining salmon runs"],
+      "important_points": [
+        "Most attacks happen when a bear is surprised",
+        "Bear spray has a strong record of stopping aggression"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Cheetah",
+      "scientific_name": "Acinonyx jubatus",
+      "type": "Big cat",
+      "habitat": "Open savannas, grasslands, semi-deserts",
+      "regions": ["Eastern and Southern Africa", "Small population in Iran (Asiatic cheetah)"],
+      "diet": "Carnivore: gazelles, impala, hares, birds",
+      "physical": {
+        "weight": "21-65 kg",
+        "length": "1.1-1.5 m plus long tail",
+        "top_speed": "Up to about 100-110 km/h in short bursts"
+      },
+      "lifespan_wild": "10-12 years",
+      "social_structure": "Females solitary; males often form small coalitions",
+      "activity_pattern": "Mostly by day, avoiding lions and hyenas",
+      "conservation_status": "Vulnerable (Asiatic cheetah: Critically Endangered)",
+      "danger_level": "Low",
+      "behaviours": [
+        "Relies on sight and speed, not strength, to hunt",
+        "Chases last about 20-60 seconds before the cheetah tires",
+        "Often loses kills to lions, leopards and hyenas",
+        "Uses termite mounds or tree trunks as lookouts"
+      ],
+      "communication": "Chirps, purrs, growls; cannot roar",
+      "reproduction": "2-6 cubs; mothers hide cubs in dense grass and move them often",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Keep your distance and remain in the vehicle on safari",
+            "Keep noise low so hunts are not disrupted",
+            "Stay away from cubs"
+          ],
+          "dont": [
+            "Do not surround or crowd a cheetah with vehicles",
+            "Do not get out of the vehicle",
+            "Do not chase or follow a hunting cheetah"
+          ]
+        },
+        "if_attacked": "Attacks on humans are extremely rare; back away slowly and appear large."
+      },
+      "interesting_facts": [
+        "Fastest land animal",
+        "Semi-retractable claws act like running spikes",
+        "Black 'tear marks' reduce sun glare"
+      ],
+      "threats": ["Habitat loss", "Illegal pet trade", "Conflict with livestock farmers", "Low genetic diversity"],
+      "important_points": [
+        "Tourist crowding can cause cheetahs to abandon hunts",
+        "Cubs suffer very high mortality from predators"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Elephant",
+      "scientific_name": "Loxodonta africana, L. cyclotis, Elephas maximus",
+      "type": "Large herbivore",
+      "habitat": "Savannas, forests, grasslands, wetlands",
+      "regions": ["Africa (savanna and forest elephants)", "South and Southeast Asia (Asian elephant)"],
+      "diet": "Herbivore: grass, bark, fruit, roots; up to ~150 kg per day",
+      "physical": {
+        "weight": "Asian 2,000-5,500 kg; African up to about 6,000 kg or more",
+        "height": "2.5-4 m at the shoulder",
+        "top_speed": "About 25-40 km/h when charging"
+      },
+      "lifespan_wild": "60-70 years",
+      "social_structure": "Matriarch-led herds of related females and calves; adult males roam alone or in bachelor groups",
+      "activity_pattern": "Active day and night, rests in the hottest hours",
+      "conservation_status": "African savanna: Endangered; African forest: Critically Endangered; Asian: Endangered",
+      "danger_level": "Very high",
+      "behaviours": [
+        "Mock charges, ear flapping, head shaking and trumpeting are warnings",
+        "Males in musth are unpredictable and aggressive",
+        "Mourns and shows care for dead herd members",
+        "Raids crops, causing human-elephant conflict"
+      ],
+      "communication": "Low-frequency rumbles that travel kilometres, trumpets, touch, foot-stomping",
+      "reproduction": "Gestation about 22 months; single calf, cared for by the whole herd",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Keep at least 50-100 m away, farther from herds with calves",
+            "Retreat calmly if the elephant faces you and flaps ears",
+            "Stay in the vehicle with the engine ready to move"
+          ],
+          "dont": [
+            "Do not honk, flash lights or block their path or road crossings",
+            "Do not go between a calf and its mother",
+            "Do not approach solitary males"
+          ]
+        },
+        "if_charged": "Get behind a large tree, rock or vehicle and move off at an angle; do not freeze in the path."
+      },
+      "interesting_facts": [
+        "Trunk has around 40,000 muscles",
+        "Can recognise themselves in a mirror",
+        "Tusks are elongated incisor teeth"
+      ],
+      "threats": ["Ivory poaching", "Habitat loss and fragmentation", "Train and road collisions", "Human conflict"],
+      "important_points": [
+        "Never underestimate an elephant's speed and memory",
+        "Wildlife corridors are crucial for elephant survival"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Fox",
+      "scientific_name": "Vulpes vulpes (red fox) and other Vulpes species",
+      "type": "Small canine",
+      "habitat": "Forests, grasslands, farmland, deserts, cities",
+      "regions": ["Europe", "Asia", "North America", "North Africa", "Introduced to Australia"],
+      "diet": "Omnivore: rodents, rabbits, birds, insects, fruit, scavenged food",
+      "physical": {
+        "weight": "3-14 kg",
+        "length": "45-90 cm plus bushy tail",
+        "top_speed": "Up to about 50 km/h"
+      },
+      "lifespan_wild": "2-5 years",
+      "social_structure": "Usually solitary or in small family groups",
+      "activity_pattern": "Mostly dusk, night and dawn",
+      "conservation_status": "Least Concern",
+      "danger_level": "Low",
+      "behaviours": [
+        "Pounces on prey in a high arching jump, even through snow",
+        "Caches surplus food in the ground",
+        "Highly adaptable to urban environments",
+        "Uses dens (earths) for raising young"
+      ],
+      "communication": "Barks, screams, whines; scent marking and tail signals",
+      "reproduction": "4-6 kits in spring; both parents raise them",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Keep your distance and let it leave",
+            "Secure poultry, pets and bins at night",
+            "Contact wildlife rescue if a fox is injured or appears ill"
+          ],
+          "dont": [
+            "Do not feed or try to tame foxes",
+            "Do not touch a fox that acts unusually bold or sick; it may be rabid or have mange",
+            "Do not corner a fox"
+          ]
+        },
+        "if_bitten": "Wash the wound with soap and water for several minutes and seek medical care; rabies assessment may be needed."
+      },
+      "interesting_facts": [
+        "Can hear a mouse squeak from long distances",
+        "Uses Earth's magnetic field to help aim pounces",
+        "Pupils are vertical slits like a cat's"
+      ],
+      "threats": ["Road traffic", "Persecution", "Disease (mange, rabies, distemper)"],
+      "important_points": [
+        "Attacks on people are extremely rare",
+        "Feeding foxes makes them lose fear of humans"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Gazelle",
+      "scientific_name": "Gazella spp., Eudorcas thomsonii (Thomson's gazelle)",
+      "type": "Antelope (herbivore)",
+      "habitat": "Savannas, grasslands, semi-deserts, steppe",
+      "regions": ["Africa", "Middle East", "Central and South Asia"],
+      "diet": "Herbivore: grasses, leaves, shoots",
+      "physical": {
+        "weight": "15-75 kg depending on species",
+        "height": "60-110 cm at the shoulder",
+        "top_speed": "Thomson's gazelle up to about 80 km/h"
+      },
+      "lifespan_wild": "10-12 years",
+      "social_structure": "Herds of varying size; territorial males in breeding season",
+      "activity_pattern": "Active early morning and late afternoon",
+      "conservation_status": "Varies by species: Least Concern to Endangered (Thomson's: Near Threatened)",
+      "danger_level": "Low",
+      "behaviours": [
+        "Stotting: high bouncing leaps that signal fitness to predators",
+        "Grazes in open areas to spot predators early",
+        "Migrates in search of fresh grass",
+        "Males mark territories with dung piles and scent glands"
+      ],
+      "communication": "Snorts, alarm calls, tail flicks, stotting",
+      "reproduction": "Single fawn, which hides in grass for the first days",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Watch quietly from a distance or from a vehicle",
+            "Keep dogs controlled",
+            "Slow down on roads in gazelle country"
+          ],
+          "dont": [
+            "Do not chase herds, as this wastes their energy",
+            "Do not touch or move hidden fawns",
+            "Do not approach during the rut"
+          ]
+        },
+        "if_attacked": "Rare; a male may use horns if cornered. Retreat slowly."
+      },
+      "interesting_facts": [
+        "Both sexes often carry ridged horns",
+        "Can survive long periods with little water",
+        "Key prey for cheetahs, lions, leopards and hyenas"
+      ],
+      "threats": ["Hunting", "Habitat loss", "Fencing", "Competition with livestock"],
+      "important_points": [
+        "A lone, still fawn has not been abandoned; leave it alone",
+        "Many gazelle species are declining sharply"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Giraffe",
+      "scientific_name": "Giraffa camelopardalis (and other recognised species)",
+      "type": "Large herbivore (tallest land animal)",
+      "habitat": "Savannas, open woodlands",
+      "regions": ["Sub-Saharan Africa"],
+      "diet": "Herbivore: acacia leaves and shoots, up to ~30-40 kg per day",
+      "physical": {
+        "weight": "800-1,900 kg",
+        "height": "4.3-5.7 m",
+        "top_speed": "Up to about 55-60 km/h"
+      },
+      "lifespan_wild": "20-25 years",
+      "social_structure": "Loose, changing herds called towers; no strong leader",
+      "activity_pattern": "Browses by day and night; sleeps only a few hours in short naps",
+      "conservation_status": "Vulnerable",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "Males 'neck' (swing necks) to compete for dominance",
+        "Splays front legs to drink",
+        "Mostly peaceful but powerful kicks defend against predators",
+        "Cows hide calves and take turns guarding them"
+      ],
+      "communication": "Mostly silent; low hums at night, snorts, and body language",
+      "reproduction": "Gestation about 15 months; calf is born standing and falls about 2 m",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Observe from a vehicle or a respectful distance",
+            "Move slowly and quietly",
+            "Watch for giraffes crossing roads"
+          ],
+          "dont": [
+            "Do not approach on foot",
+            "Do not stand behind or beside one, within kick range",
+            "Do not separate a calf from its mother"
+          ]
+        },
+        "if_attacked": "Retreat; a kick can be lethal, even to lions."
+      },
+      "interesting_facts": [
+        "Has the same 7 neck vertebrae as humans, just very elongated",
+        "Each giraffe's coat pattern is unique",
+        "Heart is about 60 cm long to pump blood to the brain"
+      ],
+      "threats": ["Habitat loss", "Poaching", "Civil unrest", "Fencing and roads"],
+      "important_points": [
+        "Called a 'silent extinction' because numbers fell sharply with little attention",
+        "Kicks are the main danger to people"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Gorilla",
+      "scientific_name": "Gorilla gorilla (western), Gorilla beringei (eastern)",
+      "type": "Great ape (primate)",
+      "habitat": "Tropical and montane forests",
+      "regions": ["Central and East Africa"],
+      "diet": "Mostly herbivore: leaves, stems, fruit, with some insects",
+      "physical": {
+        "weight": "Males 140-200 kg, females 70-100 kg",
+        "height": "Up to about 1.7 m standing",
+        "top_speed": "Short bursts of about 40 km/h on all fours"
+      },
+      "lifespan_wild": "35-40 years",
+      "social_structure": "Family troops led by a dominant silverback with females and young",
+      "activity_pattern": "Active by day; builds new nests each night",
+      "conservation_status": "Critically Endangered (both species; mountain gorilla subspecies Endangered)",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "Chest-beating and charging are displays, usually bluffs",
+        "Silverback protects the group and resolves disputes",
+        "Uses simple tools in some groups",
+        "Highly social with strong bonds"
+      ],
+      "communication": "Grunts, barks, roars, chest beats, facial expressions",
+      "reproduction": "Single infant after about 8.5 months; infants nurse for 3-4 years",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Keep at least 7 m away on guided treks and follow ranger instructions",
+            "Crouch down, avoid direct eye contact and stay calm if a gorilla charges or displays",
+            "Wear a mask and stay home if you are sick; gorillas catch human diseases"
+          ],
+          "dont": [
+            "Do not run, scream or make sudden movements",
+            "Do not stare directly or smile showing teeth",
+            "Do not touch or feed gorillas"
+          ]
+        },
+        "if_attacked": "Submit, stay low and let the gorilla move away; follow guide commands."
+      },
+      "interesting_facts": [
+        "Share around 98% of DNA with humans",
+        "Each gorilla's nose print is unique",
+        "Mostly walk on knuckles"
+      ],
+      "threats": ["Poaching and bushmeat", "Habitat loss", "Ebola and respiratory diseases", "Civil conflict"],
+      "important_points": [
+        "Eco-tourism funds protection, but disease spread is a serious risk",
+        "Only about 1,000 mountain gorillas remain"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Hippo",
+      "scientific_name": "Hippopotamus amphibius",
+      "type": "Large semi-aquatic herbivore",
+      "habitat": "Rivers, lakes, swamps",
+      "regions": ["Sub-Saharan Africa"],
+      "diet": "Herbivore: grazes grasses at night, up to ~40 kg",
+      "physical": {
+        "weight": "1,300-1,800 kg (males can be larger)",
+        "length": "3.3-5 m",
+        "top_speed": "About 30 km/h on land over short distances"
+      },
+      "lifespan_wild": "40-50 years",
+      "social_structure": "Pods of 10-30, led by a dominant bull",
+      "activity_pattern": "Rests in water by day, grazes on land at night",
+      "conservation_status": "Vulnerable",
+      "danger_level": "Very high",
+      "behaviours": [
+        "Extremely territorial in water and along paths",
+        "Gaping mouth shows threat and dominance",
+        "Cannot swim, but walks or bounces along riverbeds",
+        "Defends calves fiercely"
+      ],
+      "communication": "Grunts, bellows and underwater calls; dung spraying to mark territory",
+      "reproduction": "Single calf after about 8 months, often born in water",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Keep well away from the water's edge and hippo trails",
+            "Never get between a hippo and water",
+            "Be extra careful near rivers at dusk and night"
+          ],
+          "dont": [
+            "Do not approach in boats or canoes",
+            "Do not camp near riverbanks",
+            "Do not get close to calves"
+          ]
+        },
+        "if_charged": "Move aside from its path toward water, not away from it; get behind a large tree or solid barrier."
+      },
+      "interesting_facts": [
+        "Its skin secretes a reddish oily fluid that acts as sunscreen",
+        "Closest living relatives are whales and dolphins",
+        "Can hold its breath for about 5 minutes"
+      ],
+      "threats": ["Habitat loss", "Poaching for meat and ivory teeth", "Drought"],
+      "important_points": [
+        "Considered one of Africa's most dangerous animals for people",
+        "Hippos can overturn boats"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Horse (Wild/Feral)",
+      "scientific_name": "Equus ferus (Przewalski's horse), Equus caballus (feral horses)",
+      "type": "Large herbivore (equid)",
+      "habitat": "Steppe, grasslands, deserts, scrub",
+      "regions": ["Mongolia and Central Asia (Przewalski's)", "North America (mustangs)", "Australia (brumbies)", "Europe"],
+      "diet": "Herbivore: grasses, herbs, bark in winter",
+      "physical": {
+        "weight": "Typically 250-450 kg for wild horses",
+        "height": "1.2-1.5 m at the shoulder",
+        "top_speed": "Up to about 55-70 km/h"
+      },
+      "lifespan_wild": "15-25 years",
+      "social_structure": "Harems led by a stallion with mares and foals; young males form bachelor bands",
+      "activity_pattern": "Grazes through much of the day and night",
+      "conservation_status": "Przewalski's horse: Endangered; feral horses not assessed",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "A flight animal: runs first, kicks and bites if cornered",
+        "Stallions fight to defend and gain mares",
+        "Ear position and tail signals show mood",
+        "Rests standing using a locking joint mechanism"
+      ],
+      "communication": "Neighs, whinnies, snorts, ear and body language",
+      "reproduction": "Single foal after about 11 months; foals stand within an hour",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Observe quietly from a distance of at least 25 m",
+            "Approach slowly from the front/side if handling is unavoidable and visible to the horse",
+            "Report injured horses to authorities"
+          ],
+          "dont": [
+            "Do not walk directly behind a horse, within kick range",
+            "Do not get between a stallion and his mares",
+            "Do not feed wild horses"
+          ]
+        },
+        "if_attacked": "Retreat out of its space; protect your head and chest."
+      },
+      "interesting_facts": [
+        "Przewalski's horse is the last truly wild horse subspecies",
+        "Was declared extinct in the wild in the 1960s and later reintroduced",
+        "Can sleep standing up"
+      ],
+      "threats": ["Habitat loss", "Inbreeding", "Competition with livestock", "Overpopulation in some feral herds"],
+      "important_points": [
+        "Kicks can cause serious injury or death",
+        "Feeding wild horses leads to road accidents and aggression"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Hyena",
+      "scientific_name": "Crocuta crocuta (spotted), Hyaena hyaena (striped), Parahyaena brunnea (brown)",
+      "type": "Carnivore and scavenger",
+      "habitat": "Savannas, semi-deserts, scrub, woodlands",
+      "regions": ["Africa", "Middle East", "South Asia"],
+      "diet": "Carnivore: hunts antelope, zebra; scavenges carcasses; eats bones",
+      "physical": {
+        "weight": "Spotted: 40-86 kg",
+        "length": "95-165 cm",
+        "top_speed": "About 60 km/h"
+      },
+      "lifespan_wild": "12-20 years",
+      "social_structure": "Spotted hyenas live in female-led clans of up to 80; striped and brown are more solitary",
+      "activity_pattern": "Mostly nocturnal",
+      "conservation_status": "Spotted: Least Concern; striped: Near Threatened; brown: Near Threatened",
+      "danger_level": "Moderate to high",
+      "behaviours": [
+        "Skilled hunter, not just a scavenger; spotted hyenas make most of their own kills",
+        "Clan members cooperate to hunt and defend carcasses",
+        "Can crush bones thanks to powerful jaws",
+        "May enter camps and villages for food"
+      ],
+      "communication": "Whoops, giggles ('laughing'), growls; scent marking",
+      "reproduction": "1-2 cubs born in dens; cubs born with eyes open",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Zip tents and keep food stored securely",
+            "Stay in groups and keep a fire or light at night",
+            "Back away calmly while facing the animals"
+          ],
+          "dont": [
+            "Do not sleep outside tents in hyena country",
+            "Do not leave food or rubbish around camp",
+            "Do not run"
+          ]
+        },
+        "if_attacked": "Stand your ground, shout, and fight back; seek urgent medical care."
+      },
+      "interesting_facts": [
+        "Female spotted hyenas are larger and dominant over males",
+        "Hyenas are more closely related to cats and mongooses than dogs",
+        "Digestive system can process bones, hooves and skin"
+      ],
+      "threats": ["Persecution", "Poisoning", "Habitat loss", "Snares"],
+      "important_points": [
+        "Important ecosystem cleaners that limit disease spread",
+        "Livestock protection (night corrals) reduces conflict"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Ice Bear (Polar Bear)",
+      "scientific_name": "Ursus maritimus",
+      "type": "Bear (carnivore)",
+      "habitat": "Arctic sea ice, coasts, tundra",
+      "regions": ["Arctic: Canada, Alaska, Greenland, Norway (Svalbard), Russia"],
+      "diet": "Carnivore: mainly ringed and bearded seals; also carrion",
+      "physical": {
+        "weight": "Males 350-700 kg, females 150-300 kg",
+        "length": "2-3 m",
+        "top_speed": "About 40 km/h on land; swims about 10 km/h"
+      },
+      "lifespan_wild": "20-25 years",
+      "social_structure": "Solitary except mothers with cubs and breeding pairs",
+      "activity_pattern": "Active any time; hunts seals at breathing holes",
+      "conservation_status": "Vulnerable",
+      "danger_level": "Very high",
+      "behaviours": [
+        "Excellent swimmers that can travel very long distances",
+        "Still-hunts by waiting at seal breathing holes",
+        "Pregnant females dig snow dens for winter",
+        "Curious and may see people as potential prey"
+      ],
+      "communication": "Huffs, chuffs, roars; scent trails",
+      "reproduction": "1-2 cubs born in snow dens; cubs stay with mother for about 2.5 years",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Travel only with trained guides, armed guards or approved deterrents where required",
+            "Keep camps clear of food smells and use alarm systems",
+            "Retreat slowly to a vehicle or building"
+          ],
+          "dont": [
+            "Do not run or approach a bear",
+            "Do not leave food, waste or fuel scented items outside",
+            "Do not get between a mother and cubs"
+          ]
+        },
+        "if_attacked": "Fight back; polar bear attacks are usually predatory."
+      },
+      "interesting_facts": [
+        "Fur is transparent and hollow, skin is black",
+        "Largest land carnivore",
+        "Strong sense of smell, able to detect seals from long distances"
+      ],
+      "threats": ["Sea ice loss from climate change", "Pollution", "Oil and gas activity", "Human conflict"],
+      "important_points": [
+        "One of the few bears that regularly treats humans as prey",
+        "Habitat loss is forcing more bears onto land near settlements"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Koala",
+      "scientific_name": "Phascolarctos cinereus",
+      "type": "Marsupial (herbivore)",
+      "habitat": "Eucalyptus forests and woodlands",
+      "regions": ["Eastern and Southeastern Australia"],
+      "diet": "Herbivore: eucalyptus leaves (low in nutrition, toxic to most animals)",
+      "physical": {
+        "weight": "4-15 kg",
+        "length": "60-85 cm",
+        "top_speed": "Can run short distances at about 30 km/h"
+      },
+      "lifespan_wild": "10-15 years",
+      "social_structure": "Largely solitary; males defend territories",
+      "activity_pattern": "Sleeps 18-22 hours a day; mostly active at night",
+      "conservation_status": "Vulnerable (IUCN); Endangered in parts of Australia",
+      "danger_level": "Low",
+      "behaviours": [
+        "Spends most of the day resting in tree forks",
+        "Rarely drinks, getting water from leaves",
+        "Males make loud bellows during breeding season",
+        "Climbs down to move between trees"
+      ],
+      "communication": "Deep bellows, snores, grunts; scent marking from chest glands",
+      "reproduction": "Single joey, which stays in the pouch for about 6 months then rides on the mother's back",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Observe from a distance and keep dogs away",
+            "Call a wildlife rescue service if a koala is on the ground, injured or sick",
+            "Drive carefully in koala habitat"
+          ],
+          "dont": [
+            "Do not pick up or hug koalas; they have sharp claws and can scratch badly",
+            "Do not feed them or offer water in ways that could harm them",
+            "Do not disturb sleeping koalas"
+          ]
+        },
+        "if_scratched": "Clean the wound thoroughly and see a doctor."
+      },
+      "interesting_facts": [
+        "Not a bear, but a marsupial",
+        "Has fingerprints that closely resemble human ones",
+        "Joeys eat special pap from their mother to digest eucalyptus"
+      ],
+      "threats": ["Habitat loss", "Bushfires", "Chlamydia disease", "Dog attacks and car strikes", "Climate change"],
+      "important_points": [
+        "Protecting eucalyptus forests is vital for survival",
+        "Do not handle koalas; trained rescuers should"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Leopard",
+      "scientific_name": "Panthera pardus",
+      "type": "Big cat",
+      "habitat": "Forests, savannas, mountains, deserts, near human settlements",
+      "regions": ["Africa", "Middle East", "South and Southeast Asia"],
+      "diet": "Carnivore: deer, antelope, monkeys, rodents, dogs, livestock",
+      "physical": {
+        "weight": "28-90 kg",
+        "length": "1-1.9 m plus tail",
+        "top_speed": "Up to about 58 km/h"
+      },
+      "lifespan_wild": "12-17 years",
+      "social_structure": "Solitary and territorial",
+      "activity_pattern": "Mostly nocturnal",
+      "conservation_status": "Vulnerable",
+      "danger_level": "High",
+      "behaviours": [
+        "Hoists kills into trees to keep them from lions and hyenas",
+        "Highly adaptable; lives close to humans",
+        "Stalks silently and ambushes at close range",
+        "Excellent climber and swimmer"
+      ],
+      "communication": "Rasping 'sawing' calls, growls, purrs; scratch and scent marks",
+      "reproduction": "1-3 cubs raised by the mother in hidden dens",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Give it space and let it leave",
+            "Secure pets, livestock and waste at night",
+            "Walk in groups with a torch after dark"
+          ],
+          "dont": [
+            "Do not run, crouch or turn your back",
+            "Do not crowd it for photos",
+            "Do not leave small children outside unattended at night"
+          ]
+        },
+        "if_attacked": "Fight back aggressively, targeting the face; seek urgent medical care."
+      },
+      "interesting_facts": [
+        "Each leopard's rosette pattern is unique",
+        "Black leopards (panthers) are a melanistic form",
+        "Can carry prey heavier than itself up a tree"
+      ],
+      "threats": ["Habitat loss", "Poaching for skins", "Human conflict", "Prey decline"],
+      "important_points": [
+        "Conflict rises as cities expand into leopard habitat",
+        "Call forest authorities rather than attempting rescue yourself"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Lion",
+      "scientific_name": "Panthera leo",
+      "type": "Big cat",
+      "habitat": "Savannas, grasslands, open woodlands",
+      "regions": ["Sub-Saharan Africa", "Gir Forest, India (Asiatic lion)"],
+      "diet": "Carnivore: zebra, wildebeest, buffalo, antelope",
+      "physical": {
+        "weight": "Males 150-250 kg, females 120-182 kg",
+        "length": "1.7-2.5 m plus tail",
+        "top_speed": "Up to about 80 km/h in short sprints"
+      },
+      "lifespan_wild": "10-14 years (males often shorter)",
+      "social_structure": "Prides of related females, cubs and a few males",
+      "activity_pattern": "Rests up to 20 hours; hunts at night and dawn",
+      "conservation_status": "Vulnerable",
+      "danger_level": "Very high",
+      "behaviours": [
+        "Females hunt cooperatively",
+        "Males defend the pride and territory",
+        "Roars can be heard from kilometres away",
+        "Takes over kills from other predators"
+      ],
+      "communication": "Roars, growls, grunts; scent marking and rubbing",
+      "reproduction": "2-4 cubs after about 110 days; cubs raised communally",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Stay inside the vehicle on safari",
+            "If on foot, stand your ground and back away slowly facing the lions",
+            "Keep children and group members close"
+          ],
+          "dont": [
+            "Do not run, which triggers a chase",
+            "Do not get out of a vehicle near lions",
+            "Do not approach cubs"
+          ]
+        },
+        "if_attacked": "Fight back, aiming at the face and eyes."
+      },
+      "interesting_facts": [
+        "Only big cat with a visible gender difference (the male's mane)",
+        "Cubs are born with spots that fade",
+        "Lion tongues have backward-facing spines for scraping meat"
+      ],
+      "threats": ["Habitat loss", "Prey decline", "Retaliatory killing", "Trophy hunting and trade"],
+      "important_points": [
+        "Lion numbers have fallen sharply over recent decades",
+        "Lions are most active at night; avoid walking after dark"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Meerkat",
+      "scientific_name": "Suricata suricatta",
+      "type": "Small mongoose (carnivore/insectivore)",
+      "habitat": "Dry open plains, scrub, desert",
+      "regions": ["Kalahari Desert: Botswana, Namibia, South Africa"],
+      "diet": "Insectivore/omnivore: insects, spiders, scorpions, small reptiles, eggs",
+      "physical": {
+        "weight": "0.6-1 kg",
+        "length": "25-35 cm plus tail",
+        "top_speed": "About 30 km/h"
+      },
+      "lifespan_wild": "5-8 years",
+      "social_structure": "Mobs (clans) of 20-50 with a dominant breeding pair",
+      "activity_pattern": "Active by day; sleeps in burrows at night",
+      "conservation_status": "Least Concern",
+      "danger_level": "Low",
+      "behaviours": [
+        "Sentries stand on lookout and sound alarm calls for predators",
+        "Digs extensive burrow systems",
+        "Sunbathes in the morning to warm up",
+        "Adults teach pups to handle scorpions"
+      ],
+      "communication": "Distinct alarm calls for aerial or ground predators; purrs and barks",
+      "reproduction": "2-5 pups; the whole mob helps raise and guard them",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Observe quietly from a distance",
+            "Stay on paths and avoid trampling burrows",
+            "Support ethical wildlife tourism only"
+          ],
+          "dont": [
+            "Do not handle, feed or keep meerkats as pets",
+            "Do not block burrow entrances",
+            "Do not make sudden loud noises"
+          ]
+        },
+        "if_bitten": "Rare; wash the wound and see a doctor."
+      },
+      "interesting_facts": [
+        "Resistant to some scorpion venom",
+        "Sentries rotate duty to give others time to eat",
+        "Dark patches around the eyes reduce sun glare"
+      ],
+      "threats": ["Predators (eagles, jackals, snakes)", "Drought and climate change", "Disease such as tuberculosis"],
+      "important_points": [
+        "Highly cooperative breeders",
+        "Meerkats do not make good pets and are best left wild"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Panda (Giant Panda)",
+      "scientific_name": "Ailuropoda melanoleuca",
+      "type": "Bear (mostly herbivore)",
+      "habitat": "Cool, damp bamboo forests in mountains",
+      "regions": ["Central China: Sichuan, Shaanxi, Gansu"],
+      "diet": "Mostly bamboo (12-38 kg a day), occasionally small animals",
+      "physical": {
+        "weight": "70-125 kg",
+        "length": "1.2-1.9 m",
+        "top_speed": "About 30 km/h in short bursts"
+      },
+      "lifespan_wild": "15-20 years (up to about 30 in care)",
+      "social_structure": "Solitary",
+      "activity_pattern": "Eats 10-16 hours per day, resting between feeding",
+      "conservation_status": "Vulnerable",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "Spends most waking time eating bamboo",
+        "Uses an enlarged wrist bone as a 'pseudo-thumb'",
+        "Marks trees with scent and claw scratches",
+        "Climbs trees to escape danger and rest"
+      ],
+      "communication": "Bleats, honks, growls, chirps; scent marking",
+      "reproduction": "Usually 1-2 cubs; newborns are tiny (about 100 g) and blind",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Keep your distance and follow reserve rules",
+            "Report sightings of sick or injured pandas to rangers",
+            "Support protected reserves and conservation groups"
+          ],
+          "dont": [
+            "Do not approach, touch or feed wild pandas",
+            "Do not enter breeding areas",
+            "Do not leave rubbish in bamboo forests"
+          ]
+        },
+        "if_attacked": "Rare; pandas have strong jaws, so retreat slowly."
+      },
+      "interesting_facts": [
+        "Has a carnivore's digestive system but eats bamboo",
+        "Black and white colouring may provide camouflage and communication",
+        "Wild population is around 1,800"
+      ],
+      "threats": ["Habitat loss and fragmentation", "Bamboo die-offs", "Climate change", "Low birth rate"],
+      "important_points": [
+        "Conservation has improved its status from Endangered to Vulnerable",
+        "Wild pandas live only in China"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Porcupine",
+      "scientific_name": "Erethizon dorsatum (North American), Hystrix cristata (crested)",
+      "type": "Large rodent",
+      "habitat": "Forests, rocky hills, scrub, farmland",
+      "regions": ["North America", "Africa", "Europe", "Asia"],
+      "diet": "Herbivore: bark, leaves, roots, fruit, crops",
+      "physical": {
+        "weight": "5-14 kg (North American); up to about 27 kg (crested)",
+        "length": "60-90 cm",
+        "top_speed": "Slow, about 3-10 km/h"
+      },
+      "lifespan_wild": "5-10 years",
+      "social_structure": "Mostly solitary; some species form family groups",
+      "activity_pattern": "Mostly nocturnal",
+      "conservation_status": "Least Concern",
+      "danger_level": "Low (quills can injure)",
+      "behaviours": [
+        "Raises quills, turns its back and swings its tail when threatened",
+        "Cannot shoot quills; they detach on contact",
+        "Chews bones and antlers for minerals",
+        "Climbs trees to feed (North American)"
+      ],
+      "communication": "Teeth chattering, grunts, whines, quill rattling",
+      "reproduction": "Usually a single porcupette with soft quills that harden within hours",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Give it space and keep dogs away",
+            "Slowly back off and let it leave",
+            "Seek a vet quickly if a pet is quilled"
+          ],
+          "dont": [
+            "Do not touch or corner a porcupine",
+            "Do not pull quills out yourself if embedded deeply; they can migrate",
+            "Do not let dogs approach"
+          ]
+        },
+        "if_quilled": "See a doctor or vet; quills have barbs and can work deeper into the body."
+      },
+      "interesting_facts": [
+        "North American porcupines have about 30,000 quills",
+        "Quills are modified hairs",
+        "Some quills have a mild antibiotic coating"
+      ],
+      "threats": ["Road traffic", "Hunting", "Habitat loss"],
+      "important_points": [
+        "Quills usually cause painful injuries and infection risk, rarely death",
+        "Predators like fishers and some big cats can still hunt them"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Red Wolf",
+      "scientific_name": "Canis rufus",
+      "type": "Canine (carnivore)",
+      "habitat": "Coastal wetlands, forests, prairies",
+      "regions": ["Southeastern United States (wild population in North Carolina)"],
+      "diet": "Carnivore: white-tailed deer, rabbits, raccoons, rodents",
+      "physical": {
+        "weight": "20-36 kg",
+        "length": "1.2-1.6 m",
+        "top_speed": "About 50 km/h"
+      },
+      "lifespan_wild": "6-7 years",
+      "social_structure": "Small family packs of parents and offspring",
+      "activity_pattern": "Mostly dawn, dusk and night",
+      "conservation_status": "Critically Endangered",
+      "danger_level": "Low",
+      "behaviours": [
+        "Shy and avoids people",
+        "Pups are raised in dens by both parents and pack helpers",
+        "Territorial; howls to mark and communicate",
+        "Interbreeds with coyotes where ranges overlap"
+      ],
+      "communication": "Howls, barks, whines; scent marking",
+      "reproduction": "Usually 3-6 pups in spring",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Observe from a distance and report sightings to wildlife agencies",
+            "Keep pets leashed and vaccinated in red wolf areas",
+            "Slow down on roads at night"
+          ],
+          "dont": [
+            "Do not feed or approach",
+            "Do not shoot or harass; harming a red wolf is illegal",
+            "Do not mistake it for a coyote"
+          ]
+        },
+        "if_attacked": "Extremely rare; back away and make yourself large."
+      },
+      "interesting_facts": [
+        "One of the rarest canids in the world",
+        "Smaller than gray wolves but larger than coyotes",
+        "Declared extinct in the wild in 1980, then reintroduced"
+      ],
+      "threats": ["Vehicle collisions", "Gunshot mortality", "Hybridisation with coyotes", "Tiny population size"],
+      "important_points": [
+        "Fewer than a few dozen live in the wild",
+        "Captive breeding is essential for survival"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Rhino",
+      "scientific_name": "Ceratotherium simum, Diceros bicornis, Rhinoceros unicornis, R. sondaicus, Dicerorhinus sumatrensis",
+      "type": "Large herbivore",
+      "habitat": "Savannas, grasslands, floodplains, forests",
+      "regions": ["Africa (white, black)", "South and Southeast Asia (Indian, Javan, Sumatran)"],
+      "diet": "Herbivore: grass (white, Indian) or leaves and shrubs (black, Javan, Sumatran)",
+      "physical": {
+        "weight": "700-2,300 kg depending on species",
+        "height": "1.2-1.9 m at the shoulder",
+        "top_speed": "Up to about 50-55 km/h"
+      },
+      "lifespan_wild": "35-50 years",
+      "social_structure": "Mostly solitary; white rhinos form small groups",
+      "activity_pattern": "Active at dawn, dusk and night; wallows in midday heat",
+      "conservation_status": "White: Near Threatened; Indian: Vulnerable; Black, Javan, Sumatran: Critically Endangered",
+      "danger_level": "High",
+      "behaviours": [
+        "Poor eyesight, but excellent hearing and smell",
+        "Charges perceived threats, including vehicles",
+        "Wallows in mud to cool down and protect skin",
+        "Marks territory with dung middens"
+      ],
+      "communication": "Snorts, grunts, squeals; dung and urine marking",
+      "reproduction": "Single calf after 15-16 months; calves stay for 2-3 years",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "View from a vehicle or at a distance with a guide",
+            "Stay downwind and quiet",
+            "Retreat quietly if it appears agitated"
+          ],
+          "dont": [
+            "Do not approach on foot",
+            "Do not get between mother and calf",
+            "Do not use flash or loud noise"
+          ]
+        },
+        "if_charged": "Climb a tree or get behind a large obstacle; rhinos turn poorly and can be dodged sideways."
+      },
+      "interesting_facts": [
+        "Horn is made of keratin, like hair and fingernails",
+        "Black and white rhinos are both grey; the difference is mouth shape",
+        "Some species have two horns, others one"
+      ],
+      "threats": ["Poaching for horn", "Habitat loss", "Small populations"],
+      "important_points": [
+        "Poaching is the biggest threat to survival",
+        "Anti-poaching patrols have helped some populations recover"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Tiger",
+      "scientific_name": "Panthera tigris",
+      "type": "Big cat",
+      "habitat": "Tropical and temperate forests, mangroves, grasslands",
+      "regions": ["India", "Southeast Asia", "Russian Far East", "Nepal", "Bhutan"],
+      "diet": "Carnivore: deer, wild boar, gaur, buffalo",
+      "physical": {
+        "weight": "100-300 kg",
+        "length": "2.4-3.3 m including tail",
+        "top_speed": "Up to about 65 km/h"
+      },
+      "lifespan_wild": "10-15 years",
+      "social_structure": "Solitary and territorial",
+      "activity_pattern": "Mostly dusk, night and dawn",
+      "conservation_status": "Endangered",
+      "danger_level": "Very high",
+      "behaviours": [
+        "Stealth ambush predator",
+        "Marks territory with scent, scratches and urine",
+        "Strong swimmer that cools off in water",
+        "Usually avoids humans unless surprised or injured"
+      ],
+      "communication": "Roars, chuffs, growls; scent and scratch marks",
+      "reproduction": "2-4 cubs; cubs stay with mother for about 2 years",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Stay calm, face the tiger and back away slowly",
+            "Stay together in a group and appear large",
+            "Leave the area if fresh pugmarks or kills are found"
+          ],
+          "dont": [
+            "Do not run or turn your back",
+            "Do not make sudden movements",
+            "Do not approach kills or cubs"
+          ]
+        },
+        "if_attacked": "Fight back, targeting eyes and nose; seek emergency help."
+      },
+      "interesting_facts": [
+        "Stripe patterns are unique, like fingerprints",
+        "Largest living cat species",
+        "India holds more than half of the world's wild tigers"
+      ],
+      "threats": ["Poaching", "Habitat loss", "Prey depletion", "Human-wildlife conflict"],
+      "important_points": [
+        "Tiger reserves protect entire ecosystems",
+        "Village safety measures reduce conflict"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Timber Wolf",
+      "scientific_name": "Canis lupus (including C. l. lycaon, eastern timber wolf)",
+      "type": "Canine (carnivore)",
+      "habitat": "Forests, mountains, taiga",
+      "regions": ["Canada", "Northern United States", "Europe", "Asia"],
+      "diet": "Carnivore: deer, elk, moose, beaver, smaller mammals",
+      "physical": {
+        "weight": "23-50 kg",
+        "length": "1.2-1.8 m including tail",
+        "top_speed": "About 55-60 km/h in short bursts"
+      },
+      "lifespan_wild": "6-8 years",
+      "social_structure": "Packs of 5-10 led by a breeding pair",
+      "activity_pattern": "Mostly dusk, night and dawn",
+      "conservation_status": "Least Concern",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "Hunts cooperatively and travels long distances",
+        "Howls to gather the pack and mark territory",
+        "Generally avoids people",
+        "Pack members help raise pups"
+      ],
+      "communication": "Howls, growls, whines; body language and scent",
+      "reproduction": "4-6 pups born in dens in spring",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Stay calm, stand tall and back away slowly",
+            "Keep dogs leashed in wolf country",
+            "Make noise if wolves approach too closely"
+          ],
+          "dont": [
+            "Do not run",
+            "Do not feed wolves or let them get used to people",
+            "Do not approach dens or pups"
+          ]
+        },
+        "if_attacked": "Fight back; attacks are rare, usually involving habituated animals."
+      },
+      "interesting_facts": [
+        "Wolves are keystone predators that shape ecosystems",
+        "A wolf's howl can be heard up to about 10 km in open areas",
+        "Pups are born deaf and blind"
+      ],
+      "threats": ["Hunting and persecution", "Habitat fragmentation", "Hybridisation with coyotes"],
+      "important_points": [
+        "Fed or habituated wolves are the ones most likely to become a problem",
+        "Wolf reintroduction can restore balance to ecosystems"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Warthog",
+      "scientific_name": "Phacochoerus africanus",
+      "type": "Wild pig (omnivore)",
+      "habitat": "Savannas, open woodlands, grasslands",
+      "regions": ["Sub-Saharan Africa"],
+      "diet": "Mainly grasses, roots, bulbs; also fruit and carrion",
+      "physical": {
+        "weight": "50-150 kg",
+        "length": "0.9-1.5 m",
+        "top_speed": "About 48 km/h"
+      },
+      "lifespan_wild": "12-15 years",
+      "social_structure": "Sounders of females and young; adult males mostly solitary",
+      "activity_pattern": "Active by day; shelters in burrows at night",
+      "conservation_status": "Least Concern",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "Kneels on front legs to dig and feed",
+        "Takes over abandoned burrows and enters backwards for defence",
+        "Runs with tail held straight up like an antenna",
+        "Wallows in mud to cool down and avoid parasites"
+      ],
+      "communication": "Grunts, squeals, growls; tail signals",
+      "reproduction": "2-4 piglets born in burrows",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Watch from a distance and keep dogs controlled",
+            "Retreat slowly if the warthog turns to face you",
+            "Climb onto something high if charged"
+          ],
+          "dont": [
+            "Do not approach burrows or piglets",
+            "Do not corner a warthog",
+            "Do not feed them"
+          ]
+        },
+        "if_attacked": "Protect your legs and body; tusks can inflict deep cuts."
+      },
+      "interesting_facts": [
+        "The 'warts' are fleshy facial pads that protect during fights",
+        "Tusks can reach up to about 25 cm",
+        "Important prey for lions, leopards and hyenas"
+      ],
+      "threats": ["Hunting", "Habitat loss", "African swine fever"],
+      "important_points": [
+        "Usually flees, but will fight if cornered or protecting young",
+        "Can carry diseases that affect livestock"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "White Wolf (Arctic Wolf)",
+      "scientific_name": "Canis lupus arctos",
+      "type": "Canine (carnivore)",
+      "habitat": "Arctic tundra, ice and rocky terrain",
+      "regions": ["Northern Canada", "Greenland"],
+      "diet": "Carnivore: muskoxen, Arctic hares, caribou, lemmings",
+      "physical": {
+        "weight": "25-70 kg",
+        "length": "1-1.8 m",
+        "top_speed": "About 60 km/h in short bursts"
+      },
+      "lifespan_wild": "7 years or more",
+      "social_structure": "Packs of about 2-20 led by a breeding pair",
+      "activity_pattern": "Adapted to months of darkness or constant daylight",
+      "conservation_status": "Least Concern (as part of gray wolf)",
+      "danger_level": "Low to moderate",
+      "behaviours": [
+        "Thick white double coat helps camouflage and insulate",
+        "Hunts together to take large prey such as muskoxen",
+        "Has little contact with people, so it is less fearful but still wild",
+        "Can go days without food"
+      ],
+      "communication": "Howls, whines, body language; scent marks",
+      "reproduction": "2-3 pups born in rocky dens or burrows in summer",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Keep your distance and observe quietly",
+            "Store food securely when camping in the Arctic",
+            "Back away slowly if wolves approach"
+          ],
+          "dont": [
+            "Do not feed or lure wolves",
+            "Do not run",
+            "Do not approach dens"
+          ]
+        },
+        "if_attacked": "Rare; stand tall, shout and fight back if needed."
+      },
+      "interesting_facts": [
+        "Has shorter ears, muzzle and legs than other wolves to reduce heat loss",
+        "Lives in one of the harshest climates on Earth",
+        "Some wolves elsewhere also have white coats"
+      ],
+      "threats": ["Climate change affecting prey", "Oil, gas and mining", "Limited food supply"],
+      "important_points": [
+        "Lack of fear of humans can lead to risky encounters, so keep distance",
+        "Keep a clean camp in the Arctic"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Wild Boar",
+      "scientific_name": "Sus scrofa",
+      "type": "Wild pig (omnivore)",
+      "habitat": "Forests, farmland, scrub, wetlands",
+      "regions": ["Europe", "Asia", "North Africa", "Introduced in the Americas and Australia"],
+      "diet": "Omnivore: roots, crops, acorns, insects, small animals, carrion",
+      "physical": {
+        "weight": "50-200 kg",
+        "length": "1-1.8 m",
+        "top_speed": "Up to about 40-48 km/h"
+      },
+      "lifespan_wild": "4-10 years",
+      "social_structure": "Sounders of sows and piglets; mature boars mostly solitary",
+      "activity_pattern": "Mostly nocturnal or crepuscular",
+      "conservation_status": "Least Concern",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "Roots and ploughs the ground, damaging crops",
+        "Uses tusks defensively when cornered or injured",
+        "Sows are very protective of piglets",
+        "Strong swimmer"
+      ],
+      "communication": "Grunts, squeals, huffing; scent marking",
+      "reproduction": "4-8 piglets with striped coats",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Give it space and let it pass",
+            "Use fencing and secure waste around farms and homes",
+            "Climb onto something high if charged"
+          ],
+          "dont": [
+            "Do not corner or provoke a boar",
+            "Do not approach piglets",
+            "Do not let dogs chase boars"
+          ]
+        },
+        "if_attacked": "Protect your legs and groin; seek medical care for tusk wounds."
+      },
+      "interesting_facts": [
+        "Good sense of smell, used to find buried food",
+        "Ancestor of domestic pigs",
+        "Piglets lose stripes after a few months"
+      ],
+      "threats": ["Hunting", "Vehicle collisions", "African swine fever"],
+      "important_points": [
+        "Can carry diseases that affect livestock and humans",
+        "Invasive populations damage ecosystems and farms"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Zebra",
+      "scientific_name": "Equus quagga (plains), Equus grevyi (Grevy's), Equus zebra (mountain)",
+      "type": "Large herbivore (equid)",
+      "habitat": "Savannas, grasslands, open woodlands, mountains",
+      "regions": ["Eastern and Southern Africa"],
+      "diet": "Herbivore: mainly grasses",
+      "physical": {
+        "weight": "175-450 kg",
+        "height": "1.1-1.5 m at the shoulder",
+        "top_speed": "Up to about 65 km/h"
+      },
+      "lifespan_wild": "20-25 years",
+      "social_structure": "Plains zebra: harems led by a stallion; Grevy's zebra: territorial males, loose groups",
+      "activity_pattern": "Active day and night, grazing most of the time",
+      "conservation_status": "Plains: Near Threatened; Grevy's: Endangered; Mountain: Vulnerable",
+      "danger_level": "Moderate",
+      "behaviours": [
+        "Moves in large herds during migration with wildebeest",
+        "Bites and kicks hard when threatened",
+        "Stallions guard mares and foals",
+        "Stripes can confuse predators and deter biting flies"
+      ],
+      "communication": "Barks, brays, snorts; ear and tail positions",
+      "reproduction": "Single foal after about 12 months; foals walk within an hour",
+      "how_to_treat": {
+        "if_you_encounter": {
+          "do": [
+            "Observe from a vehicle or at a safe distance",
+            "Give herds space at road and water crossings",
+            "Keep your voice low"
+          ],
+          "dont": [
+            "Do not approach on foot, within kick range",
+            "Do not get between a stallion and his harem",
+            "Do not feed zebras"
+          ]
+        },
+        "if_attacked": "Retreat and protect your head; kicks and bites can break bones."
+      },
+      "interesting_facts": [
+        "Every zebra has a unique stripe pattern",
+        "Zebras have never been truly domesticated",
+        "Foal memorises its mother's stripes soon after birth"
+      ],
+      "threats": ["Habitat loss", "Hunting", "Competition with livestock", "Fencing blocking migration"],
+      "important_points": [
+        "Zebras are much more aggressive than they look",
+        "Protecting migration routes is vital for survival"
+      ]
+    }
+  ]
+}

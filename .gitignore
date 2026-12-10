@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.pytest_cache/
+.aistudio/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.log
+.env*
+!.env.example

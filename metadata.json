@@ -1,0 +1,6 @@
+{
+  "name": "WildGuard AI",
+  "description": "Where Technology Protects the Wild — AI wildlife monitoring and 3D habitat telemetry.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_LOCAL_MODEL"]
+}
